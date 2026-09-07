@@ -4,18 +4,7 @@
 
 [首页](https://github.com/skyboooox/KinopioHub/wiki/Home) · [Home](https://github.com/skyboooox/KinopioHub/wiki/Home-EN)
 
-**SDK**
-
-- JavaScript · [中文](https://github.com/skyboooox/KinopioHub/wiki/JavaScript-ZH) / [EN](https://github.com/skyboooox/KinopioHub/wiki/JavaScript)
-- Python · [中文](https://github.com/skyboooox/KinopioHub/wiki/Python-ZH) / [EN](https://github.com/skyboooox/KinopioHub/wiki/Python)
-- C++ · [中文](https://github.com/skyboooox/KinopioHub/wiki/CPP-ZH) / [EN](https://github.com/skyboooox/KinopioHub/wiki/CPP)
-- Arduino · [中文](https://github.com/skyboooox/KinopioHub/wiki/Arduino-ZH) / [EN](https://github.com/skyboooox/KinopioHub/wiki/Arduino)
-- ROS · [中文](https://github.com/skyboooox/KinopioHub/wiki/ROS-ZH) / [EN](https://github.com/skyboooox/KinopioHub/wiki/ROS)
-
-**Components / 组件**
-
-- Web · [中文](https://github.com/skyboooox/KinopioHub/wiki/Web-ZH) / [EN](https://github.com/skyboooox/KinopioHub/wiki/Web)
-- Server · [中文](https://github.com/skyboooox/KinopioHub/wiki/Server-ZH) / [EN](https://github.com/skyboooox/KinopioHub/wiki/Server)
+JavaScript · [中文](https://github.com/skyboooox/KinopioHub/wiki/JavaScript-ZH) / [EN](https://github.com/skyboooox/KinopioHub/wiki/JavaScript)
 
 **Guides / 指南**
 

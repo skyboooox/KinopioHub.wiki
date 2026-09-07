@@ -6,17 +6,11 @@
 
 让不同设备和编程语言通过稳定的变量引用共享当前值。
 
-## SDK
+## JavaScript
 
-- [JavaScript](https://github.com/skyboooox/KinopioHub/wiki/JavaScript-ZH)
-- [Python](https://github.com/skyboooox/KinopioHub/wiki/Python-ZH)
-- [C++](https://github.com/skyboooox/KinopioHub/wiki/CPP-ZH)
-- [Arduino](https://github.com/skyboooox/KinopioHub/wiki/Arduino-ZH)
-- [ROS](https://github.com/skyboooox/KinopioHub/wiki/ROS-ZH)
+[使用指南](https://github.com/skyboooox/KinopioHub/wiki/JavaScript-ZH)
 
-## 配套组件
-
-[Web](https://github.com/skyboooox/KinopioHub/wiki/Web-ZH) · [Kinopio-server](https://github.com/skyboooox/KinopioHub/wiki/Server-ZH)
+目前仅重写 JavaScript；其他语言尚未开始重写。
 
 ## 项目指南
 

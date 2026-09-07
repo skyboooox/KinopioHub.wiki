@@ -24,7 +24,7 @@ Bootstrap 验证已有同级仓库、克隆缺失仓库，并为 Kinopio-server 
 
 ## GitHub Wiki
 
-入口 Markdown 是 [Wiki](https://github.com/skyboooox/KinopioHub/wiki) 的唯一正文来源。`docs/wiki-home.md` 生成中文 Home，`docs/wiki-home.en.md` 生成 Home-EN。英文主题文件无后缀，`.zh.md` 源文件生成 `-ZH` 页面。生成器转换文档链接并保留代码示例。
+入口 Markdown 是 [Wiki](https://github.com/skyboooox/KinopioHub/wiki) 的唯一正文来源。`docs/wiki-home.md` 生成中文 Home，`docs/wiki-home.en.md` 生成 Home-EN。英文主题文件无后缀，`.zh.md` 源文件生成 `-ZH` 页面。生成器转换文档链接并保留代码示例。 当前仅提供 JavaScript SDK 的使用指南，其他语言尚未开始重写。
 
 ```sh
 node --test scripts/wiki.test.mjs

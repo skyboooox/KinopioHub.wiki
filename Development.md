@@ -24,7 +24,7 @@ For routine updates, use `node scripts/workspace.mjs fetch` or `pull`. Pull only
 
 ## GitHub Wiki
 
-Portal Markdown is the single source for the [Wiki](https://github.com/skyboooox/KinopioHub/wiki). `docs/wiki-home.md` generates Chinese Home; `docs/wiki-home.en.md` generates Home-EN. English topic filenames are unsuffixed; `.zh.md` sources generate `-ZH` pages. The generator converts document links while preserving code examples.
+Portal Markdown is the single source for the [Wiki](https://github.com/skyboooox/KinopioHub/wiki). `docs/wiki-home.md` generates Chinese Home; `docs/wiki-home.en.md` generates Home-EN. English topic filenames are unsuffixed; `.zh.md` sources generate `-ZH` pages. The generator converts document links while preserving code examples. Only the JavaScript SDK has a usage guide here; rewrites of other languages have not started.
 
 ```sh
 node --test scripts/wiki.test.mjs

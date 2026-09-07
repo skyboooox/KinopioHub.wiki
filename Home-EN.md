@@ -6,17 +6,11 @@
 
 Share current values across devices and languages through stable variable references.
 
-## SDKs
+## JavaScript
 
-- [JavaScript](https://github.com/skyboooox/KinopioHub/wiki/JavaScript)
-- [Python](https://github.com/skyboooox/KinopioHub/wiki/Python)
-- [C++](https://github.com/skyboooox/KinopioHub/wiki/CPP)
-- [Arduino](https://github.com/skyboooox/KinopioHub/wiki/Arduino)
-- [ROS](https://github.com/skyboooox/KinopioHub/wiki/ROS)
+[Usage guide](https://github.com/skyboooox/KinopioHub/wiki/JavaScript)
 
-## Components
-
-[Web](https://github.com/skyboooox/KinopioHub/wiki/Web) · [Kinopio-server](https://github.com/skyboooox/KinopioHub/wiki/Server)
+Only JavaScript is being rewritten; rewrites of other languages have not started.
 
 ## Guides
 
