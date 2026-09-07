@@ -2,6 +2,8 @@
 
 # JavaScript SDK
 
+[中文](https://github.com/skyboooox/KinopioHub/wiki/JavaScript-ZH) · [Documentation home](https://github.com/skyboooox/KinopioHub/wiki/Home-EN)
+
 `kinopio-hub@3.0.0-alpha.1` is a local, unpublished rewrite for Node.js 24+ and modern browsers. Values exist only in SDK RAM. SDKs connect directly to ordinary NATS Core and exchange their current state. No extra state service, managed broker, JetStream, or server fork is required.
 
 Each new Hub starts with empty RAM and a new writer identity. A live peer can supply its current values; without peers, a bounded query establishes known absence. If every SDK closes, the last copy disappears. A browser reload also clears its RAM, although another online peer may repopulate it.
@@ -112,4 +114,4 @@ npm run test:browser
 
 Browser checks require Playwright's Chromium. Tests use ordinary upstream NATS and no state responder. The test broker binary can be supplied through `KINOPIO_NATS_SERVER`; otherwise the test-only launcher downloads and verifies a pinned binary into temporary-directory cache.
 
-The API and wire protocol are incompatible with JS 2.x and unchanged Python, ROS, Arduino, C++, and Web implementations. Replace legacy `getScope()/getVariable()` calls with `scope()/var()`. The abandoned persistent alpha also has no migration path: remove `storageKey`, `dataDir`, `maxStoreBytes`, `synced()`, edge imports, and edge CLI deployment. No files or browser databases are loaded or converted. New instances always have independent writer identities. Cross-language compatibility requires separate implementation and repeatable integration tests.
+The API and wire protocol are incompatible with JS 2.x and unchanged Python, ROS, Arduino, C++, and Web implementations. Replace legacy `getScope()/getVariable()` calls with `scope()/var()`. Cross-language compatibility requires separate implementation and repeatable integration tests.

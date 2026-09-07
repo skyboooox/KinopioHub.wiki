@@ -2,14 +2,10 @@
 
 # Cross-repository integration tests
 
-This directory is reserved for tests that exercise two or more KinopioHub repositories together. Unit and package-specific tests remain in their owning repositories.
+[English](https://github.com/skyboooox/KinopioHub/wiki/Integration) · [简体中文](https://github.com/skyboooox/KinopioHub/wiki/Integration-ZH) · [Home](https://github.com/skyboooox/KinopioHub/wiki/Home-EN)
 
-Every integration scenario should record:
+This directory is reserved for tests exercising two or more KinopioHub repositories together. Unit and package tests remain in their owning repositories.
 
-- repository versions or commit hashes;
-- NATS Server or `Kinopio-server` version;
-- transports and authentication modes;
-- expected subject and payload behavior;
-- a deterministic setup and teardown path.
+Each scenario must record component versions or commits, the NATS Server or Kinopio-server version, transports and authentication, expected subject/payload behavior, and deterministic setup and teardown.
 
-No cross-repository test has been declared authoritative yet. The initial CI validates workspace metadata only.
+No cross-repository test has been declared authoritative yet. Workspace metadata checks and JavaScript's own Node/browser tests do not establish cross-language compatibility. See [compatibility](https://github.com/skyboooox/KinopioHub/wiki/Compatibility) and [development](https://github.com/skyboooox/KinopioHub/wiki/Development).

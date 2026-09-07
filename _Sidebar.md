@@ -2,12 +2,25 @@
 
 **KinopioHub**
 
-- [文档首页](https://github.com/skyboooox/KinopioHub/wiki/Home)
-- [JavaScript SDK](https://github.com/skyboooox/KinopioHub/wiki/JavaScript)
-- [架构与仓库边界](https://github.com/skyboooox/KinopioHub/wiki/Architecture)
-- [兼容性](https://github.com/skyboooox/KinopioHub/wiki/Compatibility)
-- [项目来源](https://github.com/skyboooox/KinopioHub/wiki/Origins)
-- [开发流程](https://github.com/skyboooox/KinopioHub/wiki/Development)
-- [集成测试](https://github.com/skyboooox/KinopioHub/wiki/Integration)
+[首页](https://github.com/skyboooox/KinopioHub/wiki/Home) · [Home](https://github.com/skyboooox/KinopioHub/wiki/Home-EN)
 
-[项目主页](https://github.com/skyboooox/KinopioHub) · [问题反馈](https://github.com/skyboooox/KinopioHub/issues)
+**SDK**
+
+- JavaScript · [中文](https://github.com/skyboooox/KinopioHub/wiki/JavaScript-ZH) / [EN](https://github.com/skyboooox/KinopioHub/wiki/JavaScript)
+- Python · [中文](https://github.com/skyboooox/KinopioHub/wiki/Python-ZH) / [EN](https://github.com/skyboooox/KinopioHub/wiki/Python)
+- C++ · [中文](https://github.com/skyboooox/KinopioHub/wiki/CPP-ZH) / [EN](https://github.com/skyboooox/KinopioHub/wiki/CPP)
+- Arduino · [中文](https://github.com/skyboooox/KinopioHub/wiki/Arduino-ZH) / [EN](https://github.com/skyboooox/KinopioHub/wiki/Arduino)
+- ROS · [中文](https://github.com/skyboooox/KinopioHub/wiki/ROS-ZH) / [EN](https://github.com/skyboooox/KinopioHub/wiki/ROS)
+
+**Components / 组件**
+
+- Web · [中文](https://github.com/skyboooox/KinopioHub/wiki/Web-ZH) / [EN](https://github.com/skyboooox/KinopioHub/wiki/Web)
+- Server · [中文](https://github.com/skyboooox/KinopioHub/wiki/Server-ZH) / [EN](https://github.com/skyboooox/KinopioHub/wiki/Server)
+
+**Guides / 指南**
+
+- [架构](https://github.com/skyboooox/KinopioHub/wiki/Architecture-ZH) / [Architecture](https://github.com/skyboooox/KinopioHub/wiki/Architecture)
+- [兼容性](https://github.com/skyboooox/KinopioHub/wiki/Compatibility-ZH) / [Compatibility](https://github.com/skyboooox/KinopioHub/wiki/Compatibility)
+- [开发](https://github.com/skyboooox/KinopioHub/wiki/Development-ZH) / [Development](https://github.com/skyboooox/KinopioHub/wiki/Development)
+
+[GitHub](https://github.com/skyboooox/KinopioHub) · [Issues](https://github.com/skyboooox/KinopioHub/issues)
